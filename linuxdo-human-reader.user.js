@@ -1,12 +1,12 @@
 // ==UserScript==
 // @name         LINUXDO 拟人阅读助手（精简版）
 // @namespace    https://linux.do/
-// @version      2.6.0
+// @version      2.6.1
 // @description  逐层慢滚阅读 LINUXDO / Discourse 帖子，按楼层字数停留；真实滚动让论坛原生记录已读，不伪造任何请求。列表↔帖子自动循环。
 // @author       WorkBuddy
 // @homepage     https://github.com/wuwenyao/linuxdo-human-reader
-// @updateURL    https://raw.githubusercontent.com/wuwenyao/linuxdo-human-reader/main/linuxdo-human-reader.user.js
-// @downloadURL  https://raw.githubusercontent.com/wuwenyao/linuxdo-human-reader/main/linuxdo-human-reader.user.js
+// @updateURL    https://github.com/wuwenyao/linuxdo-human-reader/raw/refs/heads/main/linuxdo-human-reader.user.js
+// @downloadURL  https://github.com/wuwenyao/linuxdo-human-reader/raw/refs/heads/main/linuxdo-human-reader.user.js
 // @match        https://linux.do/*
 // @grant        GM_getValue
 // @grant        GM_setValue
