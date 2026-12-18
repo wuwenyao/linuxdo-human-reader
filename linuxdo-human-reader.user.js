@@ -1,9 +1,12 @@
 // ==UserScript==
 // @name         LINUXDO 拟人阅读助手（精简版）
 // @namespace    https://linux.do/
-// @version      2.5.0
+// @version      2.6.0
 // @description  逐层慢滚阅读 LINUXDO / Discourse 帖子，按楼层字数停留；真实滚动让论坛原生记录已读，不伪造任何请求。列表↔帖子自动循环。
 // @author       WorkBuddy
+// @homepage     https://github.com/wuwenyao/linuxdo-human-reader
+// @updateURL    https://raw.githubusercontent.com/wuwenyao/linuxdo-human-reader/main/linuxdo-human-reader.user.js
+// @downloadURL  https://raw.githubusercontent.com/wuwenyao/linuxdo-human-reader/main/linuxdo-human-reader.user.js
 // @match        https://linux.do/*
 // @grant        GM_getValue
 // @grant        GM_setValue
@@ -898,7 +901,7 @@
     ].join(';');
     const head = document.createElement('div');
     head.style.cssText = 'padding:9px 12px;display:flex;align-items:center;cursor:pointer;border-bottom:1px solid #30343a';
-    head.innerHTML = '<b style="flex:1">🤖 拟人阅读 v2.5 分页校验版</b><span id="lhr2-fold" style="opacity:.7">▾</span>';
+    head.innerHTML = '<b style="flex:1">🤖 拟人阅读 v2.6 自动更新版</b><span id="lhr2-fold" style="opacity:.7">▾</span>';
     head.onclick = () => {
       const hide = body.style.display !== 'none';
       body.style.display = hide ? 'none' : 'block';
